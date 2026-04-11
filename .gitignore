@@ -1,0 +1,6 @@
+node_modules/
+dist/
+backend/dist/
+frontend/dist/
+backend/src/data/data.json
+*.env
